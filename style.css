@@ -3,4 +3,7 @@ html{
     color: aqua;
     font-weight: 500;
     font-family: 'Courier New', Courier, monospace;
+    font-size: 2em;
+    margin-top: 20px;
+    text-align: center;
 }
